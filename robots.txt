@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page Not Found | Markton D. Cole</title>
+<meta name="description" content="The requested page could not be found.">
+<meta name="author" content="Markton D. Cole">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://marktoncole.github.io/404.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Page Not Found | Markton D. Cole">
+<meta property="og:description" content="The requested page could not be found.">
+<meta property="og:url" content="https://marktoncole.github.io/404.html">
+<meta property="og:image" content="https://marktoncole.github.io/assets/the-version-they-kept-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "@id": "https://marktoncole.github.io/markton-d-cole/#person", "name": "Markton D. Cole", "url": "https://marktoncole.github.io/markton-d-cole/", "jobTitle": ["Author", "Educator", "Public Servant"], "homeLocation": {"@type": "Place", "name": "Baltimore, Maryland"}, "sameAs": ["https://a.co/d/01CBnZ7Y"]}</script>
+<link rel="stylesheet" href="https://marktoncole.github.io/assets/style.css">
+</head><body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="https://marktoncole.github.io/">Markton D. Cole</a>
+<nav>
+<a href="https://marktoncole.github.io/">Home</a>
+<a href="https://marktoncole.github.io/the-version-they-kept/">The Novel</a>
+<a href="https://marktoncole.github.io/markton-d-cole/">About the Author</a>
+<a href="https://a.co/d/01CBnZ7Y" rel="noopener sponsored">Buy on Amazon</a>
+</nav></div></header>
+<main><section class="wrap hero"><div><div class="kicker">404</div><h1>Page not found</h1><p class="lead">The page you requested does not exist.</p><a class="button" href="https://marktoncole.github.io/">Return home</a></div></section></main></body></html>
